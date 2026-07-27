@@ -24,6 +24,11 @@
   }
 }
 
+.marinef-marine-content {
+  align-items: flex-end;
+  text-align: right;
+}
+
 /*
  * Tailwind v4 modern range media queries kullanır. Aşağıdaki küçük yedek,
  * eski iOS Safari sürümlerinde kritik navbar ve hero geçişlerini korur.
@@ -70,8 +75,10 @@
   }
 
   .marinef-marine-content {
+    align-items: flex-start;
     padding-top: 28px;
     padding-bottom: 28px;
+    text-align: left;
   }
 
   .marinef-categories,

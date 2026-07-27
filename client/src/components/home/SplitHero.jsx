@@ -91,9 +91,9 @@ function SplitHero() {
             />
 
             <span
-              className={`marinef-hero-content relative z-2 flex w-full max-w-190 flex-col items-start px-[clamp(32px,5vw,88px)] pt-37.5 pb-19 transition-[opacity,transform] duration-800 ease-[cubic-bezier(0.16,1,0.3,1)] max-[760px]:max-w-none max-[760px]:px-6 max-[760px]:pt-25 max-[760px]:pb-6 ${
+              className={`marinef-hero-content relative z-2 flex w-full max-w-190 flex-col px-[clamp(32px,5vw,88px)] pt-37.5 pb-19 transition-[opacity,transform] duration-800 ease-[cubic-bezier(0.16,1,0.3,1)] max-[760px]:max-w-none max-[760px]:px-6 max-[760px]:pt-25 max-[760px]:pb-6 ${
                 isMedical
-                  ? ""
+                  ? "items-start"
                   : "marinef-marine-content ml-auto items-end text-right max-[760px]:m-0 max-[760px]:items-start max-[760px]:pt-7 max-[760px]:pb-7 max-[760px]:text-left"
               } ${contentState}`}
             >
