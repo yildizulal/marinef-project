@@ -108,6 +108,11 @@
   animation: mobile-panel-in 250ms ease forwards;
 }
 
+.navbar,
+.mobilePanel {
+  font-family: var(--font-primary, "Inter", Arial, sans-serif);
+}
+
 .mobileMenuList {
   display: grid;
 }

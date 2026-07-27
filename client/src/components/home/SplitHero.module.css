@@ -1,6 +1,7 @@
 .hero {
     --hero-motion: 1150ms cubic-bezier(0.16, 1, 0.3, 1);
   position: relative;
+  font-family: var(--font-primary, "Inter", Arial, sans-serif);
   display: flex;
   min-height: 100svh;
   overflow: hidden;
