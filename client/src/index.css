@@ -1,1 +1,81 @@
 @import "tailwindcss";
+
+@keyframes mobile-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes mobile-submenu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*
+ * Tailwind v4 modern range media queries kullanır. Aşağıdaki küçük yedek,
+ * eski iOS Safari sürümlerinde kritik navbar ve hero geçişlerini korur.
+ */
+@media (max-width: 1180px) {
+  .marinef-header {
+    top: 12px;
+  }
+
+  .marinef-navbar {
+    width: calc(100% - 24px);
+    height: 64px;
+    padding-right: 18px;
+    padding-left: 18px;
+    border-radius: 20px;
+  }
+
+  .marinef-desktop-nav {
+    display: none;
+  }
+
+  .marinef-mobile-toggle {
+    display: flex;
+  }
+}
+
+@media (max-width: 760px) {
+  .marinef-split-hero {
+    flex-direction: column;
+  }
+
+  .marinef-hero-panel {
+    min-height: 50svh;
+    flex: 1 1 50%;
+    flex-grow: 1;
+  }
+
+  .marinef-hero-content {
+    max-width: none;
+    align-items: flex-start;
+    margin: 0;
+    padding: 100px 24px 24px;
+    text-align: left;
+  }
+
+  .marinef-marine-content {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+
+  .marinef-categories,
+  .marinef-center-marker {
+    display: none;
+  }
+}

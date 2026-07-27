@@ -11,4 +11,8 @@ export default defineConfig({
     babel({ presets: [reactCompilerPreset()] })
   ],
   base: "/marinef-project/",
+  build: {
+    target: "es2020",
+    cssTarget: "safari14",
+  },
 })
